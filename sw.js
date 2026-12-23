@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daybook-v1';
+const CACHE_NAME = 'daybook-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
